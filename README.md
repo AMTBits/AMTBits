@@ -1,4 +1,4 @@
-# AMTWorks
+# AMTBits
 
 A personal workspace for projects, prototypes and technical exploration.
 
